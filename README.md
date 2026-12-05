@@ -1,4 +1,4 @@
-# RickDex Simples (versão 1)
+# RickDex 
 
 App em React Native + Expo que consome a Rick and Morty API (https://rickandmortyapi.com) e mostra os personagens em uma lista.
 
@@ -8,7 +8,6 @@ npm install
 npx expo install --fix
 npx expo start
 ```
-Escaneie o QR code com o app Expo Go.
 
 ## O que o app faz
 - Busca os personagens na API com `fetch`
